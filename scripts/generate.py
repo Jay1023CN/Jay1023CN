@@ -51,7 +51,6 @@ def esc(s):
 QUERY = """
 query($login: String!) {
   user(login: $login) {
-    allPublic: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     repos: repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC,
                         orderBy: {field: PUSHED_AT, direction: DESC}) {
       nodes { languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
@@ -102,6 +101,16 @@ def fetch_public_days(login):
     return sorted((date, calendar.counts[key], level) for key, (date, level) in calendar.cells.items())
 
 
+def fetch_public_repo_count(login):
+    username = urllib.parse.quote(login, safe="")
+    req = urllib.request.Request(
+        f"https://api.github.com/users/{username}",
+        headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-cards"},
+    )
+    with urllib.request.urlopen(req, timeout=60) as response:
+        return json.load(response)["public_repos"]
+
+
 def streaks(days):
     longest = run = 0
     for _, c, _ in days:
@@ -149,7 +158,7 @@ def fetch_live(cfg):
             langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
     return finish({
         "contribs_year": sum(count for _, count, _ in days),
-        "public_repos": u["allPublic"]["totalCount"],
+        "public_repos": fetch_public_repo_count(login),
         "days": days,
         "languages": langs,
     })
