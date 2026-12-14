@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="Projects: Chemistry Atlas; Leonida Atlas · GTA6 Map; Ship 42 · Pad 2 Reconstruction; 校园墙 Campus Wall"><title>Projects: Chemistry Atlas; Leonida Atlas · GTA6 Map; Ship 42 · Pad 2 Reconstruction; 校园墙 Campus Wall</title>
+<style>
+  .float { animation: float 6s ease-in-out infinite; }
+  .drift { animation: drift 18s ease-in-out infinite alternate; }
+  .tw { animation: tw 3.6s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .pulse { animation: pulse 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+  @keyframes drift { from { transform: translate(0,0) } to { transform: translate(40px,-18px) } }
+  @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
+  @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .7 } 100% { transform: scale(2.8); opacity: 0 } }
+  .scan { animation: scan 7s linear infinite; }
+  @keyframes scan { from { transform: translateY(0) } to { transform: translateY(560px) } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+  .slide { animation: slide .8s cubic-bezier(.2,.9,.3,1.2) both; }
+  @keyframes slide { from { transform: translateX(-24px); opacity: 0 } to { transform: translateX(0); opacity: 1 } }
+</style>
+
+<defs>
+  <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#17204a"/><stop offset="1" stop-color="#0d1330"/>
+  </linearGradient>
+  <pattern id="pgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28,0 L0,0 0,28" fill="none" stroke="#9cc9ff" stroke-opacity="0.07" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="pscan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9cc9ff" stop-opacity="0"/><stop offset="1" stop-color="#9cc9ff" stop-opacity="0.08"/>
+  </linearGradient>
+  <clipPath id="pcard"><rect x="1" y="1" width="858" height="460" rx="24"/></clipPath>
+  <filter id="pblur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="pglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="858" height="460" rx="24" fill="url(#pbg)"/>
+<g clip-path="url(#pcard)"><circle cx="780" cy="432" r="130" fill="#c9b6ff" opacity="0.16" filter="url(#pblur)" class="drift" style="animation-delay:-0s"/><circle cx="60" cy="40" r="100" fill="#8fe3cf" opacity="0.1" filter="url(#pblur)" class="drift" style="animation-delay:-5s"/>
+  <rect x="0" y="0" width="860" height="462" fill="url(#pgrid)"/>
+  <rect x="0" y="-60" width="860" height="60" fill="url(#pscan)" class="scan"/>
+</g>
+<rect x="1" y="1" width="858" height="460" rx="24" fill="none" stroke="#2d3a74" stroke-width="1.5"/>
+<path d="M14,30 V14 H30 M830,14 H846 V30 M846,432 V448 H830 M30,448 H14 V432" fill="none" stroke="#9cc9ff" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<rect x="40.0" y="30" width="196.9" height="34" rx="17.0" fill="#ffb3c7" fill-opacity="0.14" stroke="#ffb3c7" stroke-opacity="0.5"/><text x="138.5" y="52.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#ffb3c7">things i build · 04</text>
+<text x="820" y="52" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#aab4dc">// always building something</text>
+
+<g class="slide" style="animation-delay:0.00s">
+<rect x="40" y="90" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
+<rect x="56" y="106.0" width="48" height="44" rx="10" fill="#9cc9ff" fill-opacity="0.12" stroke="#9cc9ff" stroke-opacity="0.5"/>
+<text x="80" y="132.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#9cc9ff">CHEM</text>
+<text x="118" y="123" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">Chemistry Atlas</text>
+<text x="118" y="147" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">沪科版高中化学备课站 · 贴题找知识点和课本页 · 组卷 · 看全班错哪</text>
+<text x="798" y="123" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9cc9ff" opacity="0.8">[01]</text>
+<text x="798" y="147" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">ts · web</text>
+</g>
+<g class="slide" style="animation-delay:0.12s">
+<rect x="40" y="178" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
+<rect x="56" y="194.0" width="48" height="44" rx="10" fill="#ffb3c7" fill-opacity="0.12" stroke="#ffb3c7" stroke-opacity="0.5"/>
+<text x="80" y="220.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffb3c7">MAP</text>
+<text x="118" y="211" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">Leonida Atlas · GTA6 Map</text>
+<text x="118" y="235" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">98 个地点的 2D / 3D 互动地图 · 两条导览路线 · 9 种语言</text>
+<text x="798" y="211" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffb3c7" opacity="0.8">[02]</text>
+<text x="798" y="235" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">ts · 3d</text>
+</g>
+<g class="slide" style="animation-delay:0.24s">
+<rect x="40" y="266" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
+<rect x="56" y="282.0" width="48" height="44" rx="10" fill="#8fe3cf" fill-opacity="0.12" stroke="#8fe3cf" stroke-opacity="0.5"/>
+<text x="80" y="308.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#8fe3cf">3D</text>
+<text x="118" y="299" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">Ship 42 · Pad 2 Reconstruction</text>
+<text x="118" y="323" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">星舰 Flight 15 塔臂捕获的单图 3D 重建 · Blender 短片 · 开源 GLB</text>
+<text x="798" y="299" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8fe3cf" opacity="0.8">[03]</text>
+<text x="798" y="323" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">blender</text>
+</g>
+<g class="slide" style="animation-delay:0.36s">
+<rect x="40" y="354" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
+<rect x="56" y="370.0" width="48" height="44" rx="10" fill="#ffe3a3" fill-opacity="0.12" stroke="#ffe3a3" stroke-opacity="0.5"/>
+<text x="80" y="396.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffe3a3">WALL</text>
+<text x="118" y="387" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">校园墙 Campus Wall</text>
+<text x="118" y="411" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">学生投稿、点歌、反馈的校园社区 · 后台审核 · 同步公众号</text>
+<text x="798" y="387" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffe3a3" opacity="0.8">[04]</text>
+<text x="798" y="411" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">node · mysql</text>
+</g>
+</svg>

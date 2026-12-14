@@ -1,0 +1,54 @@
+{
+  "login": "Jay1023CN",
+  "greeting": "> hi, i'm jay",
+  "display_name": "JAY1023",
+  "tags": [
+    "full-stack web",
+    "3d & maps",
+    "typescript",
+    "python"
+  ],
+  "motto": "Build interesting things for everyone.",
+  "status": "最近在做：Chemistry Atlas · GTA6 互动地图 · Ship 42 重建",
+  "photo_caption": "jay1023 · online",
+  "illustration": "assets/illustration.jpg",
+  "weeks": 26,
+  "exclude_languages": [
+    "HTML",
+    "Jupyter Notebook",
+    "ShaderLab",
+    "HLSL"
+  ],
+  "projects_header": "things i build",
+  "projects_side_label": "// always building something",
+  "projects": [
+    {
+      "icon": "CHEM",
+      "title": "Chemistry Atlas",
+      "color": "sky",
+      "desc": "沪科版高中化学备课站 · 贴题找知识点和课本页 · 组卷 · 看全班错哪",
+      "meta": "ts · web"
+    },
+    {
+      "icon": "MAP",
+      "title": "Leonida Atlas · GTA6 Map",
+      "color": "pink",
+      "desc": "98 个地点的 2D / 3D 互动地图 · 两条导览路线 · 9 种语言",
+      "meta": "ts · 3d"
+    },
+    {
+      "icon": "3D",
+      "title": "Ship 42 · Pad 2 Reconstruction",
+      "color": "mint",
+      "desc": "星舰 Flight 15 塔臂捕获的单图 3D 重建 · Blender 短片 · 开源 GLB",
+      "meta": "blender"
+    },
+    {
+      "icon": "WALL",
+      "title": "校园墙 Campus Wall",
+      "color": "cream",
+      "desc": "学生投稿、点歌、反馈的校园社区 · 后台审核 · 同步公众号",
+      "meta": "node · mysql"
+    }
+  ]
+}
