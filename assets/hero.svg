@@ -65,7 +65,7 @@
 <rect x="40" y="266" width="110" height="60" rx="10" fill="#1b2552" fill-opacity="0.9" stroke="#9cc9ff" stroke-opacity="0.35"/>
 <rect x="40" y="266" width="3" height="60" rx="1.5" fill="#9cc9ff"/>
 <text x="54" y="285" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#9cc9ff" fill-opacity="0.85" letter-spacing="0.5">CONTRIBUTIONS</text>
-<text x="54" y="313" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="23" font-weight="800" fill="#9cc9ff">3,993</text>
+<text x="54" y="313" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="23" font-weight="800" fill="#9cc9ff">3,998</text>
 </g>
 <g class="pop" style="animation-delay:0.35s">
 <rect x="160" y="266" width="110" height="60" rx="10" fill="#1b2552" fill-opacity="0.9" stroke="#ffb3c7" stroke-opacity="0.35"/>
@@ -77,7 +77,7 @@
 <rect x="280" y="266" width="110" height="60" rx="10" fill="#1b2552" fill-opacity="0.9" stroke="#8fe3cf" stroke-opacity="0.35"/>
 <rect x="280" y="266" width="3" height="60" rx="1.5" fill="#8fe3cf"/>
 <text x="294" y="285" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8fe3cf" fill-opacity="0.85" letter-spacing="0.5">BEST STREAK</text>
-<text x="294" y="313" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="23" font-weight="800" fill="#8fe3cf">48d</text>
+<text x="294" y="313" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="23" font-weight="800" fill="#8fe3cf">49d</text>
 </g>
 <g class="pop" style="animation-delay:0.65s">
 <rect x="400" y="266" width="110" height="60" rx="10" fill="#1b2552" fill-opacity="0.9" stroke="#ffe3a3" stroke-opacity="0.35"/>
