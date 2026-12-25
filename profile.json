@@ -23,9 +23,23 @@
   "projects_side_label": "// always building something",
   "projects": [
     {
+      "icon": "CHEM",
+      "title": "Chemistry Atlas",
+      "color": "sky",
+      "desc": "沪科版高中化学备课站 · 贴题找知识点和课本页 · 组卷 · 看全班错哪",
+      "meta": "ts · web"
+    },
+    {
+      "icon": "NOTE",
+      "title": "课迹 Footnote",
+      "color": "cream",
+      "desc": "大学生家教的课后助教 · 课后总结、课表、课时账本与学情",
+      "meta": "react · fastify"
+    },
+    {
       "icon": "AI%",
       "title": "QuotaGlass",
-      "color": "sky",
+      "color": "pink",
       "desc": "桌面玻璃卡片 · 看 Codex、Claude Code、Antigravity 还剩多少额度",
       "meta": "mac · windows"
     },
@@ -35,20 +49,6 @@
       "color": "mint",
       "desc": "上海七座跨江大桥的 3D 模型 · 全线沙盘 · 开源 Blender 与 GLB",
       "meta": "blender"
-    },
-    {
-      "icon": "PET",
-      "title": "呱叽 Guaji",
-      "color": "pink",
-      "desc": "会盯着鼠标看的毛绒小青蛙 · 摸头戳肚子有反应 · 离线可玩",
-      "meta": "js · pet"
-    },
-    {
-      "icon": "SRC",
-      "title": "知乎案例溯源 Case Trace",
-      "color": "cream",
-      "desc": "6 篇“实测”其实只有 2 份独立证据 · 归回原始出处 · 逐句核对读数",
-      "meta": "ts · python"
     }
   ]
 }

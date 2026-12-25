@@ -4,6 +4,6 @@
 
 <img src="assets/activity.svg" width="100%" alt="Contribution activity and languages">
 
-<img src="assets/projects.svg" width="100%" alt="Things I build: QuotaGlass, Huangpu Bridges, Guaji, Zhihu Case Trace">
+<img src="assets/projects.svg" width="100%" alt="Things I build: Chemistry Atlas, Footnote, QuotaGlass, Huangpu Bridges">
 
 </div>
