@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="Projects: Chemistry Atlas; Leonida Atlas · GTA6 Map; Ship 42 · Pad 2 Reconstruction; 校园墙 Campus Wall"><title>Projects: Chemistry Atlas; Leonida Atlas · GTA6 Map; Ship 42 · Pad 2 Reconstruction; 校园墙 Campus Wall</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="Projects: Chemistry Atlas; 课迹 Footnote; QuotaGlass; 黄浦江七桥 Huangpu Bridges"><title>Projects: Chemistry Atlas; 课迹 Footnote; QuotaGlass; 黄浦江七桥 Huangpu Bridges</title>
 <style>
   .float { animation: float 6s ease-in-out infinite; }
   .drift { animation: drift 18s ease-in-out infinite alternate; }
@@ -55,29 +55,29 @@
 </g>
 <g class="slide" style="animation-delay:0.12s">
 <rect x="40" y="178" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
-<rect x="56" y="194.0" width="48" height="44" rx="10" fill="#ffb3c7" fill-opacity="0.12" stroke="#ffb3c7" stroke-opacity="0.5"/>
-<text x="80" y="220.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffb3c7">MAP</text>
-<text x="118" y="211" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">Leonida Atlas · GTA6 Map</text>
-<text x="118" y="235" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">98 个地点的 2D / 3D 互动地图 · 两条导览路线 · 9 种语言</text>
-<text x="798" y="211" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffb3c7" opacity="0.8">[02]</text>
-<text x="798" y="235" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">ts · 3d</text>
+<rect x="56" y="194.0" width="48" height="44" rx="10" fill="#ffe3a3" fill-opacity="0.12" stroke="#ffe3a3" stroke-opacity="0.5"/>
+<text x="80" y="220.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffe3a3">NOTE</text>
+<text x="118" y="211" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">课迹 Footnote</text>
+<text x="118" y="235" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">大学生家教的课后助教 · 课后总结、课表、课时账本与学情</text>
+<text x="798" y="211" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffe3a3" opacity="0.8">[02]</text>
+<text x="798" y="235" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">react · fastify</text>
 </g>
 <g class="slide" style="animation-delay:0.24s">
 <rect x="40" y="266" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
-<rect x="56" y="282.0" width="48" height="44" rx="10" fill="#8fe3cf" fill-opacity="0.12" stroke="#8fe3cf" stroke-opacity="0.5"/>
-<text x="80" y="308.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#8fe3cf">3D</text>
-<text x="118" y="299" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">Ship 42 · Pad 2 Reconstruction</text>
-<text x="118" y="323" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">星舰 Flight 15 塔臂捕获的单图 3D 重建 · Blender 短片 · 开源 GLB</text>
-<text x="798" y="299" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8fe3cf" opacity="0.8">[03]</text>
-<text x="798" y="323" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">blender</text>
+<rect x="56" y="282.0" width="48" height="44" rx="10" fill="#ffb3c7" fill-opacity="0.12" stroke="#ffb3c7" stroke-opacity="0.5"/>
+<text x="80" y="308.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffb3c7">AI%</text>
+<text x="118" y="299" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">QuotaGlass</text>
+<text x="118" y="323" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">桌面玻璃卡片 · 看 Codex、Claude Code、Antigravity 还剩多少额度</text>
+<text x="798" y="299" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffb3c7" opacity="0.8">[03]</text>
+<text x="798" y="323" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">mac · windows</text>
 </g>
 <g class="slide" style="animation-delay:0.36s">
 <rect x="40" y="354" width="780" height="76" rx="16" fill="#1b2552" fill-opacity="0.85" stroke="#2d3a74"/>
-<rect x="56" y="370.0" width="48" height="44" rx="10" fill="#ffe3a3" fill-opacity="0.12" stroke="#ffe3a3" stroke-opacity="0.5"/>
-<text x="80" y="396.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#ffe3a3">WALL</text>
-<text x="118" y="387" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">校园墙 Campus Wall</text>
-<text x="118" y="411" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">学生投稿、点歌、反馈的校园社区 · 后台审核 · 同步公众号</text>
-<text x="798" y="387" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ffe3a3" opacity="0.8">[04]</text>
-<text x="798" y="411" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">node · mysql</text>
+<rect x="56" y="370.0" width="48" height="44" rx="10" fill="#8fe3cf" fill-opacity="0.12" stroke="#8fe3cf" stroke-opacity="0.5"/>
+<text x="80" y="396.0" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#8fe3cf">3D</text>
+<text x="118" y="387" font-family="'Nunito','SF Pro Rounded','Varela Round','Segoe UI','PingFang SC','Noto Sans CJK SC','DengXian',sans-serif" font-size="19" font-weight="800" fill="#f4f6ff">黄浦江七桥 Huangpu Bridges</text>
+<text x="118" y="411" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','DengXian','WenQuanYi Zen Hei',sans-serif" font-size="14" fill="#aab4dc">上海七座跨江大桥的 3D 模型 · 全线沙盘 · 开源 Blender 与 GLB</text>
+<text x="798" y="387" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8fe3cf" opacity="0.8">[04]</text>
+<text x="798" y="411" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#7480b0">blender</text>
 </g>
 </svg>

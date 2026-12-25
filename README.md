@@ -4,6 +4,6 @@
 
 <img src="assets/activity.svg" width="100%" alt="Contribution activity and languages">
 
-<img src="assets/projects.svg" width="100%" alt="Things I build: Chemistry Atlas, Leonida Atlas GTA6 map, Ship 42 reconstruction, Campus Wall">
+<img src="assets/projects.svg" width="100%" alt="Things I build: Chemistry Atlas, Footnote, QuotaGlass, Huangpu Bridges">
 
 </div>
