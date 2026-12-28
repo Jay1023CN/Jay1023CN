@@ -26,7 +26,7 @@
       "icon": "CHEM",
       "title": "Chemistry Atlas",
       "color": "sky",
-      "desc": "沪科版高中化学备课站 · 贴题找知识点和课本页 · 组卷 · 看全班错哪",
+      "desc": "沪科版/人教版高中化学备课站 · 贴题找知识点和课本页 · 组卷 · 看全班错哪",
       "meta": "ts · web"
     },
     {
@@ -40,7 +40,7 @@
       "icon": "AI%",
       "title": "QuotaGlass",
       "color": "pink",
-      "desc": "桌面玻璃卡片 · 看 Codex、Claude Code、Antigravity 还剩多少额度",
+      "desc": "桌面玻璃卡片 · Codex、Claude Code、Antigravity 与 Gemini（仅 Windows）剩余额度",
       "meta": "mac · windows"
     },
     {
